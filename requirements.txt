@@ -1,0 +1,6 @@
+# No external dependencies required for basic functionality
+# The script agent uses only Python standard library
+
+# Optional: For enhanced semantic search with OpenAI
+# openai>=1.0.0
+

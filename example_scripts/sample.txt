@@ -1,0 +1,5 @@
+This is a sample text file for testing the file processor script.
+It contains multiple lines of text.
+The file processor will count lines, words, and characters.
+This helps demonstrate the script agent's ability to execute scripts with arguments.
+
